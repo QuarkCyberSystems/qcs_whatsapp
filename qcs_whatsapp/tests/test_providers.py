@@ -1,5 +1,6 @@
 import unittest
 from unittest.mock import patch, MagicMock
+from qcs_whatsapp.providers import get_provider, PROVIDERS
 from qcs_whatsapp.providers.meta_cloud import MetaCloudProvider
 
 
@@ -89,3 +90,38 @@ class TestMetaCloudProvider(unittest.TestCase):
 
         with self.assertRaises(Exception):
             self.provider.send_text("+invalid", "Hello")
+
+    @patch("qcs_whatsapp.providers.meta_cloud.requests.post")
+    @patch("builtins.open", new_callable=MagicMock)
+    def test_upload_media_success(self, mock_open, mock_post):
+        mock_open.return_value.__enter__ = MagicMock(return_value=b"filedata")
+        mock_open.return_value.__exit__ = MagicMock(return_value=False)
+
+        mock_response = MagicMock()
+        mock_response.status_code = 200
+        mock_response.json.return_value = {"id": "media_12345"}
+        mock_post.return_value = mock_response
+
+        result = self.provider.upload_media("/tmp/invoice.pdf", "application/pdf")
+        self.assertEqual(result, "media_12345")
+
+
+class TestGetProvider(unittest.TestCase):
+    def test_get_provider_returns_correct_instance(self):
+        account = MagicMock()
+        account.provider = "Meta Cloud API"
+        account.phone_number_id = "123456789"
+        account.get_password.return_value = "test_token"
+
+        provider = get_provider(account)
+        self.assertIsInstance(provider, MetaCloudProvider)
+
+    @patch("frappe.throw", side_effect=Exception("Unsupported"))
+    def test_get_provider_unknown_provider_raises(self, mock_throw):
+        account = MagicMock()
+        account.provider = "Unknown Provider"
+
+        with self.assertRaises(Exception):
+            get_provider(account)
+
+        mock_throw.assert_called_once()
