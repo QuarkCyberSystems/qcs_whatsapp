@@ -1,0 +1,41 @@
+{
+ "actions": [],
+ "creation": "2026-04-12 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "placeholder",
+  "doctype_field"
+ ],
+ "fields": [
+  {
+   "columns": 4,
+   "description": "e.g. {{1}}, {{2}}",
+   "fieldname": "placeholder",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Placeholder",
+   "reqd": 1
+  },
+  {
+   "columns": 6,
+   "description": "e.g. customer_name, grand_total",
+   "fieldname": "doctype_field",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "DocType Field",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-04-12 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Qcs Whatsapp",
+ "name": "WhatsApp Template Field",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "creation",
+ "sort_order": "DESC"
+}
