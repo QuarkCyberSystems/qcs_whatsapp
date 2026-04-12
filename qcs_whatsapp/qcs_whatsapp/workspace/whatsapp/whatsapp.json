@@ -1,101 +1,125 @@
 {
-  "name": "WhatsApp",
-  "doctype": "Workspace",
-  "module": "Qcs Whatsapp",
-  "label": "WhatsApp",
-  "title": "WhatsApp",
-  "icon": "comment",
-  "public": 1,
-  "shortcuts": [
-    {
-      "label": "WhatsApp Account",
-      "link_to": "WhatsApp Account",
-      "type": "DocType",
-      "color": "green"
-    },
-    {
-      "label": "WhatsApp Template",
-      "link_to": "WhatsApp Template",
-      "type": "DocType",
-      "color": "blue"
-    },
-    {
-      "label": "WhatsApp Message Log",
-      "link_to": "WhatsApp Message Log",
-      "type": "DocType",
-      "color": "grey"
-    },
-    {
-      "label": "WhatsApp Notification",
-      "link_to": "WhatsApp Notification",
-      "type": "DocType",
-      "color": "orange"
-    },
-    {
-      "label": "WhatsApp Bulk Campaign",
-      "link_to": "WhatsApp Bulk Campaign",
-      "type": "DocType",
-      "color": "red"
-    }
-  ],
-  "links": [
-    {
-      "label": "Settings",
-      "type": "Card Break",
-      "hidden": 0
-    },
-    {
-      "label": "WhatsApp Account",
-      "link_to": "WhatsApp Account",
-      "link_type": "DocType",
-      "type": "Link",
-      "hidden": 0,
-      "is_query_report": 0,
-      "description": "Configure WhatsApp Business API credentials"
-    },
-    {
-      "label": "WhatsApp Template",
-      "link_to": "WhatsApp Template",
-      "link_type": "DocType",
-      "type": "Link",
-      "hidden": 0,
-      "is_query_report": 0,
-      "description": "Map Meta-approved templates to document fields"
-    },
-    {
-      "label": "Messaging",
-      "type": "Card Break",
-      "hidden": 0
-    },
-    {
-      "label": "WhatsApp Message Log",
-      "link_to": "WhatsApp Message Log",
-      "link_type": "DocType",
-      "type": "Link",
-      "hidden": 0,
-      "is_query_report": 0,
-      "description": "View all sent WhatsApp messages and delivery status"
-    },
-    {
-      "label": "WhatsApp Notification",
-      "link_to": "WhatsApp Notification",
-      "link_type": "DocType",
-      "type": "Link",
-      "hidden": 0,
-      "is_query_report": 0,
-      "description": "Auto-send rules triggered on document events"
-    },
-    {
-      "label": "WhatsApp Bulk Campaign",
-      "link_to": "WhatsApp Bulk Campaign",
-      "link_type": "DocType",
-      "type": "Link",
-      "hidden": 0,
-      "is_query_report": 0,
-      "description": "Send bulk WhatsApp messages to filtered recipients"
-    }
-  ],
-  "charts": [],
-  "number_cards": [],
-  "custom_blocks": []
+ "charts": [],
+ "content": "[{\"id\":\"wa_header_1\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>WhatsApp Integration</b></span>\",\"col\":12}},{\"id\":\"wa_shortcut_1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"WhatsApp Account\",\"col\":3}},{\"id\":\"wa_shortcut_2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"WhatsApp Template\",\"col\":3}},{\"id\":\"wa_shortcut_3\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"WhatsApp Message Log\",\"col\":3}},{\"id\":\"wa_shortcut_4\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"WhatsApp Notification\",\"col\":3}},{\"id\":\"wa_shortcut_5\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"WhatsApp Bulk Campaign\",\"col\":3}},{\"id\":\"wa_spacer_1\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"wa_header_2\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Settings</b></span>\",\"col\":12}},{\"id\":\"wa_card_1\",\"type\":\"card\",\"data\":{\"card_name\":\"Settings\",\"col\":4}},{\"id\":\"wa_card_2\",\"type\":\"card\",\"data\":{\"card_name\":\"Messaging\",\"col\":4}}]",
+ "creation": "2026-04-12 00:00:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "comment",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "WhatsApp",
+ "links": [
+  {
+   "description": "Configure WhatsApp Business API credentials",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "WhatsApp Account",
+   "link_to": "WhatsApp Account",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "description": "Map Meta-approved templates to document fields",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "WhatsApp Template",
+   "link_to": "WhatsApp Template",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Settings",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "description": "View all sent WhatsApp messages and delivery status",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "WhatsApp Message Log",
+   "link_to": "WhatsApp Message Log",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "description": "Auto-send rules triggered on document events",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "WhatsApp Notification",
+   "link_to": "WhatsApp Notification",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "description": "Send bulk WhatsApp messages to filtered recipients",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "WhatsApp Bulk Campaign",
+   "link_to": "WhatsApp Bulk Campaign",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Messaging",
+   "onboard": 0,
+   "type": "Card Break"
+  }
+ ],
+ "modified": "2026-04-12 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Qcs Whatsapp",
+ "name": "WhatsApp",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "restrict_to_domain": "",
+ "roles": [],
+ "sequence_id": 30,
+ "shortcuts": [
+  {
+   "color": "Green",
+   "label": "WhatsApp Account",
+   "link_to": "WhatsApp Account",
+   "type": "DocType"
+  },
+  {
+   "color": "Blue",
+   "label": "WhatsApp Template",
+   "link_to": "WhatsApp Template",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "label": "WhatsApp Message Log",
+   "link_to": "WhatsApp Message Log",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "label": "WhatsApp Notification",
+   "link_to": "WhatsApp Notification",
+   "type": "DocType"
+  },
+  {
+   "color": "Red",
+   "label": "WhatsApp Bulk Campaign",
+   "link_to": "WhatsApp Bulk Campaign",
+   "type": "DocType"
+  }
+ ],
+ "title": "WhatsApp"
 }
